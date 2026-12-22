@@ -1,0 +1,50 @@
+[
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS",
+    "required": "vMAR.LSS"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.ES",
+    "required": "vMAR.LSS.ES"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.Lexico",
+    "required": "vMAR.LSS.Lexico"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.PLN",
+    "required": "vMAR.LSS.PLN"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.UDTMT",
+    "required": "vMAR.LSS.UDTMT"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.ADTR.Textual",
+    "required": "vMAR.LSS.ADTR.Textual"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.Expansion",
+    "required": "vMAR.LSS.Expansion"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.ObservatorioSemantico",
+    "required": "vMAR.LSS.ObservatorioSemantico"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.Multilingue",
+    "required": "vMAR.LSS.Multilingue"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.EN",
+    "required": "vMAR.LSS.EN"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.LSS.Validacion",
+    "required": "vMAR.LSS.Validacion"
+  },
+  {
+    "repository": "https://github.com/RubenMoreValencia/vMAR.ADTR",
+    "required": "vMAR.ADTR"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "project": "vMAR.LSS.Distribucion",
+  "milestone": "LSS-H12",
+  "version": "0.1.0-candidate",
+  "state": "candidate-pending-local-validation",
+  "publication": "owner-managed",
+  "abi_core": 1
+}

@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.21)
+project(lss_python_sdk_consumer LANGUAGES C)
+find_package(vMAR_LSS CONFIG REQUIRED)
+add_executable(lss_sdk_es observatorio.c)
+add_executable(lss_sdk_en english.c)
+target_link_libraries(lss_sdk_es PRIVATE vMAR_LSS::observatorio)
+target_link_libraries(lss_sdk_en PRIVATE vMAR_LSS::en)
+set_target_properties(lss_sdk_es lss_sdk_en PROPERTIES C_STANDARD 23 C_STANDARD_REQUIRED YES)
