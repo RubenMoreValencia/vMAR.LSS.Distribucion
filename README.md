@@ -1,55 +1,59 @@
 # vMAR.LSS.Distribucion
 
-[Español](README.md) · [English](README.en.md)
+Distribución H21 de vMAR.LSS bajo la filosofía DSNeuralRNAS.
+Integra el SDK C23, las verificaciones de interoperabilidad y el expediente local.
 
-## Función
+## Requisitos
 
-Coordina la distribución del SDK ES/EN.
+macOS con Clang C23, CMake 3.21+, Git, Python 3 y R/RStudio.
+Los repositorios LSS deben estar como carpetas hermanas. Se requieren también
+vMAR.LSS, vMAR.LSS.ES y vMAR.LSS.Lexico. Los proveedores vMAR, Prototypes,
+MLP y ADTR se recuperan por revisión fijada cuando están disponibles localmente
+o desde GitHub si hace falta conexión. Las revisiones están en
+`validation/h20/docs/proveedores.lock`.
 
-## Flujo
+## Lion C
 
-```mermaid
-flowchart TD
-  n0["Fuentes"]
-  n1["SDK"]
-  n2["validación y sellado"]
-  n0 --> n1 --> n2
-```
-
-## Dependencias
-
-- [vMAR.LSS](https://github.com/RubenMoreValencia/vMAR.LSS)
-- [vMAR.LSS.ES](https://github.com/RubenMoreValencia/vMAR.LSS.ES)
-- [vMAR.LSS.Lexico](https://github.com/RubenMoreValencia/vMAR.LSS.Lexico)
-- [vMAR.LSS.PLN](https://github.com/RubenMoreValencia/vMAR.LSS.PLN)
-- [vMAR.LSS.UDTMT](https://github.com/RubenMoreValencia/vMAR.LSS.UDTMT)
-- [vMAR.LSS.ADTR.Textual](https://github.com/RubenMoreValencia/vMAR.LSS.ADTR.Textual)
-- [vMAR.LSS.Expansion](https://github.com/RubenMoreValencia/vMAR.LSS.Expansion)
-- [vMAR.LSS.ObservatorioSemantico](https://github.com/RubenMoreValencia/vMAR.LSS.ObservatorioSemantico)
-- [vMAR.LSS.Multilingue](https://github.com/RubenMoreValencia/vMAR.LSS.Multilingue)
-- [vMAR.LSS.EN](https://github.com/RubenMoreValencia/vMAR.LSS.EN)
-- [vMAR.LSS.Validacion](https://github.com/RubenMoreValencia/vMAR.LSS.Validacion)
-- [vMAR.ADTR](https://github.com/RubenMoreValencia/vMAR.ADTR)
-
-Ubica los repositorios LSS como carpetas hermanas con los nombres indicados. Se requieren las dependencias transitivas. Las revisiones externas se fijan en los contratos y archivos lock existentes. Registra los commits LSS después de publicar.
-
-## Python
-
-Requiere Python 3.10+, CMake 3.21+ y un compilador C23. La interfaz ejecuta el motor C sin paquetes Python adicionales. Ejecuta desde la raíz del proyecto.
+Desde la carpeta del repositorio:
 
 ```bash
-python3 python/vmar_lss_distribucion.py validate
-# Ejecutar scripts/validar_H12.R en R tras C/SDK PASS
-python3 python/vmar_lss_distribucion.py seal
+bash scripts/validar_c_h21.sh
 ```
 
-```python
-from vmar_lss_distribucion import build_sdk_consumer, query
-sdk = "/absolute/path/to/build-h12/RUN/sdk"
-build_sdk_consumer(sdk)
-result = query("Evidence confirms improvement.", "What evidence confirms improvement?", sdk=sdk, language="en")
+El script ejecuta H20 en una zona aislada, instala el SDK y prueba el consumidor
+externo C y el puente Python. El resultado final esperado es
+`H21 C/SDK PASS. Siguiente paso R.`.
+
+## RStudio
+
+```r
+base <- "/Users/rubenmorevalencia/Desktop/vMAR_LSS_Proyecto"
+run <- readLines(file.path(base, ".h21-validation", "latest.txt"), warn=FALSE)[1]
+source(file.path(run, "validar_H21_completo.R"), encoding="UTF-8")
 ```
 
-## Validación y publicación
+Para otra raíz, definir `LSS_ROOT` tanto en la terminal como en R. El script R
+repite las regresiones H20, comprueba el SDK instalado y sella el expediente.
+El resultado esperado es `H21 C + SDK + Python + R + regresiones H20 PASS`.
 
-Consulta RELEASE_ID.json para el estado histórico y docs/VALIDACION_PUBLICACION.md para las comprobaciones actuales. Conserva los contratos y referencias R. Publica el contenido de esta carpeta como raíz del repositorio. Los commits y la publicación corresponden al propietario.
+## Evidencias y límites
+
+En el directorio `run` se guardan H21_C_PASS.txt, H21_PYTHON_PASS.txt,
+H21_R_PASS.txt, H21_EXPEDIENTE.json y las evidencias H20.
+El expediente verifica las huellas de las fuentes de los nueve repositorios.
+El corpus H20 incluido es sintético. La generalización externa queda pendiente.
+La aceptación formal H21 corresponde al investigador.
+
+## SDK
+
+`find_package(vMAR_LSS CONFIG REQUIRED)` proporciona los objetivos
+`vMAR_LSS::validacion`, `vMAR_LSS::integrado`, `vMAR_LSS::native_es` y los
+objetivos de cada biblioteca. El prefijo se entrega al consumidor mediante
+CMAKE_PREFIX_PATH. Las bibliotecas compartidas y los recursos se instalan juntos.
+
+## Publicación
+
+Conservar el historial de cada repositorio. Copiar el contenido de cada carpeta
+de entrega a la raíz de su repositorio local. Revisar cambios y publicar en el
+orden indicado en el expediente de entrega H21. Los commits y la publicación
+se realizan desde la aplicación del propietario.

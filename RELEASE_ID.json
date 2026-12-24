@@ -1,8 +1,10 @@
 {
   "project": "vMAR.LSS.Distribucion",
-  "milestone": "LSS-H12",
-  "version": "0.1.0-candidate",
-  "state": "candidate-pending-local-validation",
+  "milestone": "LSS-H21",
+  "version": "0.2.1-h21-candidate",
+  "state": "candidate-local-validation",
+  "approved_milestones": "H13-H20",
+  "formal_acceptance": "pending-owner",
   "publication": "owner-managed",
-  "abi_core": 1
+  "previous_release": "docs/RELEASE_PRE_H21.json"
 }
