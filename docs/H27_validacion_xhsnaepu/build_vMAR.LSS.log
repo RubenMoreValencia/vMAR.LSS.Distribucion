@@ -1,0 +1,22 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS --parallel
+[ 20%] Building C object CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 20%] Building C object CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 20%] Building C object CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 26%] Building C object CMakeFiles/vmar_lss.dir/src/lss.c.o
+[ 33%] Linking C shared library libvmar_lss.dylib
+[ 33%] Built target vmar_lss
+[ 40%] Building C object CMakeFiles/lss_infra_test.dir/tests/test_infra.c.o
+[ 46%] Building C object CMakeFiles/lss_context_test.dir/tests/test_context.c.o
+[ 53%] Building C object CMakeFiles/lss_example.dir/examples/basic.c.o
+[ 66%] Building C object CMakeFiles/lss_exchange.dir/examples/exchange.c.o
+[ 66%] Building C object CMakeFiles/lss_test.dir/tests/test_lss.c.o
+[ 73%] Linking C executable lss_example
+[ 80%] Linking C executable lss_exchange
+[ 86%] Linking C executable lss_test
+[ 93%] Linking C executable lss_infra_test
+[100%] Linking C executable lss_context_test
+[100%] Built target lss_example
+[100%] Built target lss_exchange
+[100%] Built target lss_test
+[100%] Built target lss_infra_test
+[100%] Built target lss_context_test

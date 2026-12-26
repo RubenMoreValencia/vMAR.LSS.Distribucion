@@ -1,0 +1,85 @@
+cmake --build <VALIDACION>/build_Debug --parallel
+[  1%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/metrics.c.o
+[  3%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/transformations.c.o
+[  4%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/model.c.o
+[  8%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory.c.o
+[  8%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory_archive.c.o
+[  9%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory_sha256.c.o
+[ 11%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/network_science.c.o
+[ 13%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[ 14%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 16%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/maturity_science.c.o
+[ 16%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/consumer.c.o
+[ 18%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/graph.c.o
+[ 19%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 21%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/dynamics.c.o
+[ 22%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 26%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/engine_observation_v2.c.o
+[ 26%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/ffi.c.o
+[ 26%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/maturity.c.o
+[ 27%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/engine_observation.c.o
+[ 29%] Building C object h26/obs/exp_dependency/atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/relational_network.c.o
+[ 31%] Linking C shared library libvmar_lss.dylib
+[ 32%] Linking C shared library libvmar_adtr.dylib
+[ 32%] Built target vmar_lss
+[ 32%] Built target vmar_adtr_shared
+[ 36%] Building C object h26/mlng/CMakeFiles/vmar_lss_multilingue.dir/src/es_profile.c.o
+[ 36%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 37%] Building C object h26/mlng/CMakeFiles/vmar_lss_multilingue.dir/src/multilingue.c.o
+[ 39%] Linking C shared library libvmar_lss_es.dylib
+[ 39%] Linking C shared library libvmar_lss_multilingue.dylib
+[ 39%] Built target vmar_lss_es
+[ 39%] Built target vmar_lss_multilingue
+[ 40%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/CMakeFiles/vmar_lss_lexico.dir/src/lexico.c.o
+[ 42%] Building C object h26/en/CMakeFiles/vmar_lss_en.dir/src/english.c.o
+[ 44%] Linking C shared library libvmar_lss_en.dylib
+[ 45%] Linking C shared library libvmar_lss_lexico.dylib
+[ 45%] Built target vmar_lss_lexico
+[ 45%] Built target vmar_lss_en
+[ 49%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/syntax.c.o
+[ 49%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/coref.c.o
+[ 50%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln.c.o
+[ 55%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/evidence_h23.c.o
+[ 55%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/semantic_h23.c.o
+[ 55%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln_syntax.c.o
+[ 55%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/alcance.c.o
+[ 57%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/qualification_h23.c.o
+[ 59%] Linking C shared library libvmar_lss_pln.dylib
+[ 59%] Built target vmar_lss_pln
+[ 63%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/relaciones_h23.c.o
+[ 63%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/udtmt.c.o
+[ 63%] Building C object h26/obs/exp_dependency/atx_dependency/udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/memoria.c.o
+[ 65%] Linking C shared library libvmar_lss_udtmt.dylib
+[ 65%] Built target vmar_lss_udtmt
+[ 68%] Building C object h26/obs/exp_dependency/atx_dependency/CMakeFiles/vmar_lss_adtr_textual.dir/src/alcance_adtr.c.o
+[ 68%] Building C object h26/obs/exp_dependency/atx_dependency/CMakeFiles/vmar_lss_adtr_textual.dir/src/adtr_textual.c.o
+[ 68%] Linking C shared library libvmar_lss_adtr_textual.dylib
+[ 68%] Built target vmar_lss_adtr_textual
+[ 70%] Building C object h26/obs/exp_dependency/CMakeFiles/vmar_lss_expansion.dir/src/experimento_h24.c.o
+[ 73%] Building C object h26/obs/exp_dependency/CMakeFiles/vmar_lss_expansion.dir/src/expansion.c.o
+[ 73%] Building C object h26/obs/exp_dependency/CMakeFiles/vmar_lss_expansion.dir/h25/src/adapter.c.o
+[ 75%] Building C object h26/obs/exp_dependency/CMakeFiles/vmar_lss_expansion.dir/h25/src/h25.c.o
+[ 75%] Building C object h26/obs/exp_dependency/CMakeFiles/vmar_lss_expansion.dir/src/curacion.c.o
+[ 77%] Linking C shared library libvmar_lss_expansion.dylib
+[ 77%] Built target vmar_lss_expansion
+[ 81%] Building C object h26/obs/CMakeFiles/vmar_lss_observatorio.dir/src/observatorio.c.o
+[ 81%] Building C object h26/obs/CMakeFiles/vmar_lss_observatorio.dir/src/catalogo.c.o
+[ 83%] Building C object h26/obs/CMakeFiles/vmar_lss_observatorio.dir/src/lectura.c.o
+[ 83%] Building C object h26/CMakeFiles/vmar_lss_mlng_native_es.dir<DISTRIBUCION>/vMAR.LSS.Multilingue/src/native_es.c.o
+[ 85%] Linking C shared library libvmar_lss_mlng_native_es.dylib
+[ 86%] Linking C shared library libvmar_lss_observatorio.dylib
+[ 86%] Built target vmar_lss_mlng_native_es
+[ 86%] Built target vmar_lss_observatorio
+[ 90%] Building C object h26/CMakeFiles/lss_h26.dir<DISTRIBUCION>/vMAR.LSS.ObservatorioSemantico/h20/integrado.c.o
+[ 90%] Building C object h26/CMakeFiles/lss_h26.dir/src/h26.c.o
+[ 91%] Linking C shared library liblss_h26.dylib
+[ 91%] Built target lss_h26
+[ 95%] Building C object h26/CMakeFiles/lss_h26_demo.dir/src/demo.c.o
+[ 95%] Building C object CMakeFiles/lss_h27_corpus.dir/corpus_H26/src/evaluar.c.o
+[ 96%] Linking C executable lss_h26_demo
+[ 96%] Linking C executable lss_h27_corpus
+[ 96%] Built target lss_h27_corpus
+[ 96%] Built target lss_h26_demo
+[ 98%] Building C object CMakeFiles/lss_h27_consumer.dir/src/consumer.c.o
+[100%] Linking C executable lss_h27_consumer
+[100%] Built target lss_h27_consumer

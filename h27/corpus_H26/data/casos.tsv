@@ -1,0 +1,23 @@
+caso	idioma	pregunta	documentos	categoria	estado_esperado	nivel
+afirmacion_es	es	Que evidencia confirma la mejora?	es_ev	evidencia	sustentada	full
+negacion_es	es	La evidencia no confirma la mejora?	es_neg	evidencia	sustentada	full
+modalidad_es	es	La estrategia puede reducir el riesgo?	es_may	control	parcial	full
+contradiccion_es	es	La estrategia reduce el riesgo?	es_con,es_no	control	contradictoria	full
+sin_evidencia_es	es	Que volcan contiene zirconio?	es_ev	evidencia	sin_evidencia	docs
+desconocida_es	es	Zzxqv	es_ev	evidencia	desconocida	docs
+correferencia_es	es	Que mejora el control?	es_ref	memoria	parcial	docs
+ambiguedad_es	es	Que mejora el control?	es_amb	memoria	parcial	docs
+expansion_es	es	Que evidencia confirma la mejora del proceso?	es_exp	expansion	sustentada	docs
+filtro_es	es	Que evidencia confirma la mejora?	es_ev,es_pos	control	sin_evidencia	docs
+largo_es	es	Que evidencia confirma la mejora?	es_long	largo	sustentada	docs
+afirmacion_en	en	What evidence confirms improvement?	en_ev	evidencia	sustentada	full
+negacion_en	en	Does evidence not confirm improvement?	en_neg	evidencia	sustentada	full
+modalidad_en	en	Can the strategy reduce risk?	en_may	control	parcial	full
+contradiccion_en	en	Does the strategy reduce risk?	en_con,en_no	control	contradictoria	full
+sin_evidencia_en	en	Which volcano contains zirconium?	en_ev	evidencia	sin_evidencia	docs
+desconocida_en	en	Zzxqv	en_ev	evidencia	desconocida	docs
+correferencia_en	en	What improves control?	en_ref	memoria	parcial	docs
+ambiguedad_en	en	What improves control?	en_amb	memoria	parcial	docs
+expansion_en	en	What evidence confirms improvement in the process?	en_exp	expansion	sustentada	docs
+filtro_en	en	What evidence confirms improvement?	en_ev,en_pos	control	sin_evidencia	docs
+largo_en	en	What evidence confirms improvement?	en_long	largo	sustentada	docs

@@ -1,0 +1,9 @@
+"caso","idioma","TP","FP","FN","precision","exhaustividad","F1"
+"afirmacion_es","es",1,0,0,1,1,1
+"negacion_es","es",1,0,0,1,1,1
+"modalidad_es","es",0,0,1,,0,0
+"contradiccion_es","es",2,0,0,1,1,1
+"afirmacion_en","en",1,0,0,1,1,1
+"negacion_en","en",1,0,0,1,1,1
+"modalidad_en","en",1,0,0,1,1,1
+"contradiccion_en","en",2,0,0,1,1,1

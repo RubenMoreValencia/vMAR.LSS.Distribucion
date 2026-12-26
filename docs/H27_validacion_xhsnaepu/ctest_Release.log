@@ -1,0 +1,11 @@
+ctest --test-dir <VALIDACION>/build_Release --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/build_Release
+Test project <VALIDACION>/build_Release
+    Start 1: h27_corpus
+1/2 Test #1: h27_corpus .......................   Passed    6.40 sec
+    Start 2: h26_demo
+2/2 Test #2: h26_demo .........................   Passed    0.43 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   6.84 sec

@@ -1,0 +1,11 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.ADTR.Textual --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.ADTR.Textual
+Test project <VALIDACION>/reg_vMAR.LSS.ADTR.Textual
+    Start 1: atx_contracts
+1/2 Test #1: atx_contracts ....................   Passed    2.82 sec
+    Start 2: atx_reference
+2/2 Test #2: atx_reference ....................   Passed    2.52 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   5.35 sec

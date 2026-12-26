@@ -1,0 +1,21 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.PLN --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.PLN
+Test project <VALIDACION>/reg_vMAR.LSS.PLN
+    Start 1: coref_candidates
+1/7 Test #1: coref_candidates .................   Passed    1.71 sec
+    Start 2: syntax_candidates
+2/7 Test #2: syntax_candidates ................   Passed    0.37 sec
+    Start 3: pln_contracts
+3/7 Test #3: pln_contracts ....................   Passed    0.53 sec
+    Start 4: pln_reference
+4/7 Test #4: pln_reference ....................   Passed    2.65 sec
+    Start 5: h23_evidence_contracts
+5/7 Test #5: h23_evidence_contracts ...........   Passed    0.30 sec
+    Start 6: h23_semantic_contracts
+6/7 Test #6: h23_semantic_contracts ...........   Passed    0.32 sec
+    Start 7: h23_qualification_contracts
+7/7 Test #7: h23_qualification_contracts ......   Passed    0.34 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   6.24 sec

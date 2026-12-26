@@ -1,0 +1,43 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.UDTMT --parallel
+[  3%] Building C object pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[  9%] Building C object pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[  9%] Building C object pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 12%] Building C object pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 15%] Linking C shared library libvmar_lss.dylib
+[ 15%] Built target vmar_lss
+[ 18%] Building C object pln_dependency/lex_dependency/es_dependency/CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 21%] Linking C shared library libvmar_lss_es.dylib
+[ 21%] Built target vmar_lss_es
+[ 25%] Building C object pln_dependency/lex_dependency/CMakeFiles/vmar_lss_lexico.dir/src/lexico.c.o
+[ 28%] Linking C shared library libvmar_lss_lexico.dylib
+[ 28%] Built target vmar_lss_lexico
+[ 43%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln_syntax.c.o
+[ 43%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln.c.o
+[ 43%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/syntax.c.o
+[ 43%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/coref.c.o
+[ 43%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/alcance.c.o
+[ 53%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/qualification_h23.c.o
+[ 53%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/evidence_h23.c.o
+[ 53%] Building C object pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/semantic_h23.c.o
+[ 56%] Linking C shared library libvmar_lss_pln.dylib
+[ 56%] Built target vmar_lss_pln
+[ 65%] Building C object CMakeFiles/vmar_lss_udtmt.dir/src/relaciones_h23.c.o
+[ 65%] Building C object CMakeFiles/vmar_lss_udtmt.dir/src/memoria.c.o
+[ 65%] Building C object CMakeFiles/vmar_lss_udtmt.dir/src/udtmt.c.o
+[ 68%] Linking C shared library libvmar_lss_udtmt.dylib
+[ 68%] Built target vmar_lss_udtmt
+[ 71%] Building C object CMakeFiles/lss_h23_r5_cli.dir/tests/validacion_h23_cli.c.o
+[ 75%] Building C object CMakeFiles/lss_h23_udtmt_test.dir/tests/test_relaciones_h23.c.o
+[ 78%] Building C object CMakeFiles/lss_udtmt_cli.dir/examples/cli.c.o
+[ 81%] Building C object CMakeFiles/lss_memoria_test.dir/tests/test_memoria.c.o
+[ 84%] Building C object CMakeFiles/lss_udtmt_test.dir/tests/test_udtmt.c.o
+[ 87%] Linking C executable lss_h23_udtmt_test
+[ 90%] Linking C executable lss_udtmt_cli
+[ 93%] Linking C executable lss_memoria_test
+[ 96%] Linking C executable lss_udtmt_test
+[100%] Linking C executable lss_h23_r5_cli
+[100%] Built target lss_udtmt_test
+[100%] Built target lss_memoria_test
+[100%] Built target lss_h23_r5_cli
+[100%] Built target lss_h23_udtmt_test
+[100%] Built target lss_udtmt_cli

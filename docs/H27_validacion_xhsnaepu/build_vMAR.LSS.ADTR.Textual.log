@@ -1,0 +1,56 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.ADTR.Textual --parallel
+[  2%] Building C object udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[  4%] Building C object udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[  6%] Building C object udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[  8%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/transformations.c.o
+[ 13%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/metrics.c.o
+[ 13%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/model.c.o
+[ 15%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/graph.c.o
+[ 17%] Building C object udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 19%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/ffi.c.o
+[ 21%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/dynamics.c.o
+[ 23%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/maturity.c.o
+[ 26%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory.c.o
+[ 28%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/maturity_science.c.o
+[ 30%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory_sha256.c.o
+[ 34%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/relational_network.c.o
+[ 34%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory_archive.c.o
+[ 36%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/network_science.c.o
+[ 39%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/engine_observation.c.o
+[ 41%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/engine_observation_v2.c.o
+[ 43%] Building C object adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/consumer.c.o
+[ 45%] Linking C shared library libvmar_lss.dylib
+[ 47%] Linking C shared library libvmar_adtr.dylib
+[ 47%] Built target vmar_lss
+[ 47%] Built target vmar_adtr_shared
+[ 50%] Building C object udtmt_dependency/pln_dependency/lex_dependency/es_dependency/CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 52%] Linking C shared library libvmar_lss_es.dylib
+[ 52%] Built target vmar_lss_es
+[ 54%] Building C object udtmt_dependency/pln_dependency/lex_dependency/CMakeFiles/vmar_lss_lexico.dir/src/lexico.c.o
+[ 56%] Linking C shared library libvmar_lss_lexico.dylib
+[ 56%] Built target vmar_lss_lexico
+[ 60%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/syntax.c.o
+[ 60%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln.c.o
+[ 69%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/evidence_h23.c.o
+[ 69%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/alcance.c.o
+[ 71%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/coref.c.o
+[ 71%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln_syntax.c.o
+[ 71%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/semantic_h23.c.o
+[ 73%] Building C object udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/qualification_h23.c.o
+[ 76%] Linking C shared library libvmar_lss_pln.dylib
+[ 76%] Built target vmar_lss_pln
+[ 82%] Building C object udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/memoria.c.o
+[ 82%] Building C object udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/udtmt.c.o
+[ 82%] Building C object udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/relaciones_h23.c.o
+[ 84%] Linking C shared library libvmar_lss_udtmt.dylib
+[ 84%] Built target vmar_lss_udtmt
+[ 89%] Building C object CMakeFiles/vmar_lss_adtr_textual.dir/src/adtr_textual.c.o
+[ 89%] Building C object CMakeFiles/vmar_lss_adtr_textual.dir/src/alcance_adtr.c.o
+[ 91%] Linking C shared library libvmar_lss_adtr_textual.dylib
+[ 91%] Built target vmar_lss_adtr_textual
+[ 93%] Building C object CMakeFiles/lss_atx_cli.dir/examples/cli.c.o
+[ 95%] Building C object CMakeFiles/lss_atx_test.dir/tests/test_atx.c.o
+[100%] Linking C executable lss_atx_test
+[100%] Linking C executable lss_atx_cli
+[100%] Built target lss_atx_test
+[100%] Built target lss_atx_cli

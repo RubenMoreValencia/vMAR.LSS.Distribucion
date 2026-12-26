@@ -1,0 +1,9 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.Multilingue --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.Multilingue
+Test project <VALIDACION>/reg_vMAR.LSS.Multilingue
+    Start 1: multilingue_contracts
+1/1 Test #1: multilingue_contracts ............   Passed    0.97 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.97 sec

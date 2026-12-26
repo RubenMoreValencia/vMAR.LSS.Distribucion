@@ -1,0 +1,192 @@
+{
+  "estado": "PASS",
+  "archivos_verificados": 1224,
+  "pasos": [
+    {
+      "paso": "config_Release",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_Release.log"
+    },
+    {
+      "paso": "build_Release",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_Release.log"
+    },
+    {
+      "paso": "ctest_Release",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_Release.log"
+    },
+    {
+      "paso": "install",
+      "codigo": 0,
+      "log": "<VALIDACION>/install.log"
+    },
+    {
+      "paso": "config_Debug",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_Debug.log"
+    },
+    {
+      "paso": "build_Debug",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_Debug.log"
+    },
+    {
+      "paso": "ctest_Debug",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_Debug.log"
+    },
+    {
+      "paso": "config_vMAR.LSS",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.log"
+    },
+    {
+      "paso": "build_vMAR.LSS",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.ES",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.ES.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.ES",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.ES.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.ES",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.ES.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.Lexico",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.Lexico.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.Lexico",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.Lexico.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.Lexico",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.Lexico.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.PLN",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.PLN.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.PLN",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.PLN.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.PLN",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.PLN.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.UDTMT",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.UDTMT.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.UDTMT",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.UDTMT.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.UDTMT",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.UDTMT.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.ADTR.Textual",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.ADTR.Textual.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.ADTR.Textual",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.ADTR.Textual.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.ADTR.Textual",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.ADTR.Textual.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.Expansion",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.Expansion.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.Expansion",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.Expansion.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.Expansion",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.Expansion.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.Multilingue",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.Multilingue.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.Multilingue",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.Multilingue.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.Multilingue",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.Multilingue.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.EN",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.EN.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.EN",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.EN.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.EN",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.EN.log"
+    },
+    {
+      "paso": "config_vMAR.LSS.ObservatorioSemantico",
+      "codigo": 0,
+      "log": "<VALIDACION>/config_vMAR.LSS.ObservatorioSemantico.log"
+    },
+    {
+      "paso": "build_vMAR.LSS.ObservatorioSemantico",
+      "codigo": 0,
+      "log": "<VALIDACION>/build_vMAR.LSS.ObservatorioSemantico.log"
+    },
+    {
+      "paso": "ctest_vMAR.LSS.ObservatorioSemantico",
+      "codigo": 0,
+      "log": "<VALIDACION>/ctest_vMAR.LSS.ObservatorioSemantico.log"
+    }
+  ],
+  "manifiesto_previo_sha256": "5fe07adcbd3a056cc36c0dcb58dce0095de56d9326a30f664312730bfd032a60"
+}

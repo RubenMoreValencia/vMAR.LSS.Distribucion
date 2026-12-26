@@ -1,0 +1,15 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.UDTMT --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.UDTMT
+Test project <VALIDACION>/reg_vMAR.LSS.UDTMT
+    Start 1: memoria_contracts
+1/4 Test #1: memoria_contracts ................   Passed    2.08 sec
+    Start 2: udtmt_contracts
+2/4 Test #2: udtmt_contracts ..................   Passed    0.51 sec
+    Start 3: udtmt_reference
+3/4 Test #3: udtmt_reference ..................   Passed    1.40 sec
+    Start 4: h23_udtmt_contracts
+4/4 Test #4: h23_udtmt_contracts ..............   Passed    0.32 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   4.31 sec

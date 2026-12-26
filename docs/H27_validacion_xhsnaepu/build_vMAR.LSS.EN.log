@@ -1,0 +1,27 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.EN --parallel
+[ 10%] Building C object mlng_dependency/lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 10%] Building C object mlng_dependency/lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[ 15%] Building C object mlng_dependency/lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 21%] Building C object mlng_dependency/lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 26%] Linking C shared library libvmar_lss.dylib
+[ 26%] Built target vmar_lss
+[ 36%] Building C object mlng_dependency/CMakeFiles/vmar_lss_multilingue.dir/src/es_profile.c.o
+[ 36%] Building C object mlng_dependency/CMakeFiles/vmar_lss_multilingue.dir/src/multilingue.c.o
+[ 42%] Linking C shared library libvmar_lss_multilingue.dylib
+[ 42%] Built target vmar_lss_multilingue
+[ 47%] Building C object CMakeFiles/vmar_lss_en.dir/src/english.c.o
+[ 52%] Linking C shared library libvmar_lss_en.dylib
+[ 52%] Built target vmar_lss_en
+[ 57%] Building C object CMakeFiles/lss_en_eval.dir/examples/cli.c.o
+[ 68%] Building C object CMakeFiles/lss_en_cli.dir/examples/cli.c.o
+[ 68%] Building C object CMakeFiles/lss_es_eval.dir/examples/cli.c.o
+[ 73%] Building C object CMakeFiles/lss_es_eval.dir/tests/pilot_es.c.o
+[ 78%] Building C object CMakeFiles/lss_en_test.dir/tests/test_english.c.o
+[ 84%] Linking C executable lss_en_test
+[ 94%] Linking C executable lss_en_cli
+[ 94%] Linking C executable lss_es_eval
+[100%] Linking C executable lss_en_eval
+[100%] Built target lss_en_cli
+[100%] Built target lss_es_eval
+[100%] Built target lss_en_eval
+[100%] Built target lss_en_test

@@ -1,0 +1,13 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.ES --parallel
+[ 44%] Building C object vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[ 44%] Building C object vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 44%] Building C object vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 44%] Building C object vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 55%] Linking C shared library libvmar_lss.dylib
+[ 55%] Built target vmar_lss
+[ 66%] Building C object CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 77%] Linking C shared library libvmar_lss_es.dylib
+[ 77%] Built target vmar_lss_es
+[ 88%] Building C object CMakeFiles/lss_es_validate.dir/examples/validate.c.o
+[100%] Linking C executable lss_es_validate
+[100%] Built target lss_es_validate

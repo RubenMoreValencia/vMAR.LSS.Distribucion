@@ -1,0 +1,25 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.Lexico --parallel
+[ 11%] Building C object es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 23%] Building C object es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 23%] Building C object es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 23%] Building C object es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[ 29%] Linking C shared library libvmar_lss.dylib
+[ 29%] Built target vmar_lss
+[ 35%] Building C object es_dependency/CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 41%] Linking C shared library libvmar_lss_es.dylib
+[ 41%] Built target vmar_lss_es
+[ 47%] Building C object CMakeFiles/vmar_lss_lexico.dir/src/lexico.c.o
+[ 52%] Linking C shared library libvmar_lss_lexico.dylib
+[ 52%] Built target vmar_lss_lexico
+[ 70%] Building C object CMakeFiles/lss_lex_context_test.dir/tests/test_context.c.o
+[ 70%] Building C object CMakeFiles/lss_lex_context_cli.dir/examples/context_cli.c.o
+[ 70%] Building C object CMakeFiles/lss_lexico_test.dir/tests/test_lexico.c.o
+[ 76%] Building C object CMakeFiles/lss_lexico_cli.dir/examples/lexico_cli.c.o
+[ 82%] Linking C executable lss_lexico_test
+[ 94%] Linking C executable lss_lex_context_test
+[ 94%] Linking C executable lss_lex_context_cli
+[100%] Linking C executable lss_lexico_cli
+[100%] Built target lss_lexico_test
+[100%] Built target lss_lex_context_cli
+[100%] Built target lss_lex_context_test
+[100%] Built target lss_lexico_cli

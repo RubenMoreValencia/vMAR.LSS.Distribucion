@@ -1,0 +1,14 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.Multilingue --parallel
+[ 40%] Building C object lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 40%] Building C object lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 40%] Building C object lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 40%] Building C object lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[ 50%] Linking C shared library libvmar_lss.dylib
+[ 50%] Built target vmar_lss
+[ 70%] Building C object CMakeFiles/vmar_lss_multilingue.dir/src/multilingue.c.o
+[ 70%] Building C object CMakeFiles/vmar_lss_multilingue.dir/src/es_profile.c.o
+[ 80%] Linking C shared library libvmar_lss_multilingue.dylib
+[ 80%] Built target vmar_lss_multilingue
+[ 90%] Building C object CMakeFiles/lss_mlng_test.dir/tests/test.c.o
+[100%] Linking C executable lss_mlng_test
+[100%] Built target lss_mlng_test

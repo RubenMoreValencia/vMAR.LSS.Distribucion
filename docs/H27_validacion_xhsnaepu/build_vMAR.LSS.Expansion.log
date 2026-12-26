@@ -1,0 +1,72 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.Expansion --parallel
+[  1%] Building C object atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[  3%] Building C object atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[  5%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/graph.c.o
+[  6%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/transformations.c.o
+[  8%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/model.c.o
+[ 10%] Building C object atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[ 12%] Building C object atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 13%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/ffi.c.o
+[ 15%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/dynamics.c.o
+[ 17%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/maturity.c.o
+[ 18%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/metrics.c.o
+[ 20%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory.c.o
+[ 22%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/maturity_science.c.o
+[ 24%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/consumer.c.o
+[ 29%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory_archive.c.o
+[ 29%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/engine_observation_v2.c.o
+[ 31%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/relational_network.c.o
+[ 25%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/trajectory_sha256.c.o
+[ 32%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/network_science.c.o
+[ 34%] Building C object atx_dependency/adtr_dependency/CMakeFiles/vmar_adtr_shared.dir/src/engine_observation.c.o
+[ 36%] Linking C shared library libvmar_lss.dylib
+[ 37%] Linking C shared library libvmar_adtr.dylib
+[ 37%] Built target vmar_lss
+[ 37%] Built target vmar_adtr_shared
+[ 39%] Building C object atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/es_dependency/CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 41%] Linking C shared library libvmar_lss_es.dylib
+[ 41%] Built target vmar_lss_es
+[ 43%] Building C object atx_dependency/udtmt_dependency/pln_dependency/lex_dependency/CMakeFiles/vmar_lss_lexico.dir/src/lexico.c.o
+[ 44%] Linking C shared library libvmar_lss_lexico.dylib
+[ 44%] Built target vmar_lss_lexico
+[ 46%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln.c.o
+[ 50%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/pln_syntax.c.o
+[ 50%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/syntax.c.o
+[ 51%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/coref.c.o
+[ 55%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/evidence_h23.c.o
+[ 55%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/alcance.c.o
+[ 56%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/semantic_h23.c.o
+[ 58%] Building C object atx_dependency/udtmt_dependency/pln_dependency/CMakeFiles/vmar_lss_pln.dir/src/qualification_h23.c.o
+[ 60%] Linking C shared library libvmar_lss_pln.dylib
+[ 60%] Built target vmar_lss_pln
+[ 63%] Building C object atx_dependency/udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/memoria.c.o
+[ 63%] Building C object atx_dependency/udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/udtmt.c.o
+[ 65%] Building C object atx_dependency/udtmt_dependency/CMakeFiles/vmar_lss_udtmt.dir/src/relaciones_h23.c.o
+[ 67%] Linking C shared library libvmar_lss_udtmt.dylib
+[ 67%] Built target vmar_lss_udtmt
+[ 70%] Building C object atx_dependency/CMakeFiles/vmar_lss_adtr_textual.dir/src/adtr_textual.c.o
+[ 70%] Building C object atx_dependency/CMakeFiles/vmar_lss_adtr_textual.dir/src/alcance_adtr.c.o
+[ 72%] Linking C shared library libvmar_lss_adtr_textual.dylib
+[ 72%] Built target vmar_lss_adtr_textual
+[ 74%] Building C object CMakeFiles/vmar_lss_expansion.dir/src/experimento_h24.c.o
+[ 79%] Building C object CMakeFiles/vmar_lss_expansion.dir/h25/src/h25.c.o
+[ 81%] Building C object CMakeFiles/vmar_lss_expansion.dir/src/expansion.c.o
+[ 81%] Building C object CMakeFiles/vmar_lss_expansion.dir/h25/src/adapter.c.o
+[ 81%] Building C object CMakeFiles/vmar_lss_expansion.dir/src/curacion.c.o
+[ 82%] Linking C shared library libvmar_lss_expansion.dylib
+[ 82%] Built target vmar_lss_expansion
+[ 84%] Building C object CMakeFiles/lss_h25_eval.dir/h25/tests/eval.c.o
+[ 86%] Building C object CMakeFiles/lss_h25_test.dir/h25/tests/test.c.o
+[ 87%] Building C object CMakeFiles/lss_exp_test.dir/tests/test_expansion.c.o
+[ 89%] Building C object CMakeFiles/lss_h24_protocol_test.dir/tests/test_h24_protocol.c.o
+[ 91%] Building C object CMakeFiles/lss_exp_cli.dir/examples/cli.c.o
+[ 93%] Linking C executable lss_h25_eval
+[ 94%] Linking C executable lss_h24_protocol_test
+[ 96%] Linking C executable lss_exp_cli
+[ 98%] Linking C executable lss_exp_test
+[100%] Linking C executable lss_h25_test
+[100%] Built target lss_h25_eval
+[100%] Built target lss_exp_cli
+[100%] Built target lss_exp_test
+[100%] Built target lss_h24_protocol_test
+[100%] Built target lss_h25_test

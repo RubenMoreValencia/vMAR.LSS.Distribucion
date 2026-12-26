@@ -1,0 +1,15 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.Expansion --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.Expansion
+Test project <VALIDACION>/reg_vMAR.LSS.Expansion
+    Start 1: expansion_contracts
+1/4 Test #1: expansion_contracts ..............   Passed    3.25 sec
+    Start 2: expansion_cli
+2/4 Test #2: expansion_cli ....................   Passed    0.75 sec
+    Start 3: h24_protocol
+3/4 Test #3: h24_protocol .....................   Passed    0.31 sec
+    Start 4: h25_contracts
+4/4 Test #4: h25_contracts ....................   Passed    0.35 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   4.67 sec

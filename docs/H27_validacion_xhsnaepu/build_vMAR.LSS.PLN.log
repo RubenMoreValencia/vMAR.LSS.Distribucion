@@ -1,0 +1,50 @@
+cmake --build <VALIDACION>/reg_vMAR.LSS.PLN --parallel
+[  2%] Building C object lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/exchange.c.o
+[  5%] Building C object lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/lss.c.o
+[  8%] Building C object lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/infra.c.o
+[ 11%] Building C object lex_dependency/es_dependency/vmar_lss_dependency/CMakeFiles/vmar_lss.dir/src/context.c.o
+[ 13%] Linking C shared library libvmar_lss.dylib
+[ 13%] Built target vmar_lss
+[ 16%] Building C object lex_dependency/es_dependency/CMakeFiles/vmar_lss_es.dir/src/resources.c.o
+[ 19%] Linking C shared library libvmar_lss_es.dylib
+[ 19%] Built target vmar_lss_es
+[ 22%] Building C object lex_dependency/CMakeFiles/vmar_lss_lexico.dir/src/lexico.c.o
+[ 25%] Linking C shared library libvmar_lss_lexico.dylib
+[ 25%] Built target vmar_lss_lexico
+[ 41%] Building C object CMakeFiles/vmar_lss_pln.dir/src/coref.c.o
+[ 41%] Building C object CMakeFiles/vmar_lss_pln.dir/src/syntax.c.o
+[ 41%] Building C object CMakeFiles/vmar_lss_pln.dir/src/pln_syntax.c.o
+[ 41%] Building C object CMakeFiles/vmar_lss_pln.dir/src/pln.c.o
+[ 41%] Building C object CMakeFiles/vmar_lss_pln.dir/src/alcance.c.o
+[ 41%] Building C object CMakeFiles/vmar_lss_pln.dir/src/evidence_h23.c.o
+[ 44%] Building C object CMakeFiles/vmar_lss_pln.dir/src/qualification_h23.c.o
+[ 47%] Building C object CMakeFiles/vmar_lss_pln.dir/src/semantic_h23.c.o
+[ 50%] Linking C shared library libvmar_lss_pln.dylib
+[ 50%] Built target vmar_lss_pln
+[ 52%] Building C object CMakeFiles/lss_h23_evidence_test.dir/tests/test_evidence_h23.c.o
+[ 55%] Building C object CMakeFiles/lss_syntax_test.dir/tests/test_syntax.c.o
+[ 58%] Building C object CMakeFiles/lss_pln_test.dir/tests/test_pln.c.o
+[ 61%] Building C object CMakeFiles/lss_pln_cli.dir/examples/cli.c.o
+[ 63%] Building C object CMakeFiles/lss_h23_qualification_test.dir/tests/test_qualification_h23.c.o
+[ 66%] Building C object CMakeFiles/lss_h13_bridge.dir/src/h13_bridge.c.o
+[ 69%] Building C object CMakeFiles/lss_h23_semantic_test.dir/tests/test_semantic_h23.c.o
+[ 72%] Building C object CMakeFiles/lss_h14_bridge.dir/src/h14_bridge.c.o
+[ 75%] Building C object CMakeFiles/lss_coref_test.dir/tests/test_coref.c.o
+[ 77%] Linking C executable lss_pln_test
+[ 80%] Linking C executable lss_syntax_test
+[ 83%] Linking C executable lss_h23_evidence_test
+[ 88%] Linking C executable lss_h23_semantic_test
+[ 88%] Linking C executable lss_h23_qualification_test
+[ 91%] Linking C shared library liblss_h13_bridge.dylib
+[ 94%] Linking C executable lss_pln_cli
+[ 97%] Linking C executable lss_coref_test
+[100%] Linking C shared library liblss_h14_bridge.dylib
+[100%] Built target lss_h23_evidence_test
+[100%] Built target lss_pln_test
+[100%] Built target lss_coref_test
+[100%] Built target lss_syntax_test
+[100%] Built target lss_pln_cli
+[100%] Built target lss_h23_qualification_test
+[100%] Built target lss_h23_semantic_test
+[100%] Built target lss_h14_bridge
+[100%] Built target lss_h13_bridge

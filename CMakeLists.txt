@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(vmar_lss_distribucion LANGUAGES C)
+get_filename_component(ROOT_DEFAULT "${CMAKE_CURRENT_SOURCE_DIR}/.." ABSOLUTE)
+set(LSS_ROOT "${ROOT_DEFAULT}" CACHE PATH "Raiz de bibliotecas")
+set(H26_DIR "${LSS_ROOT}/vMAR.LSS.ObservatorioSemantico/h26" CACHE PATH "H26")
+enable_testing()
+add_subdirectory(h27)

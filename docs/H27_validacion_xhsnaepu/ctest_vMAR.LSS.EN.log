@@ -1,0 +1,11 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.EN --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.EN
+Test project <VALIDACION>/reg_vMAR.LSS.EN
+    Start 1: english_contracts
+1/2 Test #1: english_contracts ................   Passed    1.24 sec
+    Start 2: en_contraste
+2/2 Test #2: en_contraste .....................   Passed    0.91 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   2.15 sec

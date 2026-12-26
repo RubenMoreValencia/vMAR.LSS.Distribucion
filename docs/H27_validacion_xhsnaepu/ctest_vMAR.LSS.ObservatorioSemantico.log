@@ -1,0 +1,11 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS.ObservatorioSemantico --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS.ObservatorioSemantico
+Test project <VALIDACION>/reg_vMAR.LSS.ObservatorioSemantico
+    Start 1: observatorio_contracts
+1/2 Test #1: observatorio_contracts ...........   Passed    3.36 sec
+    Start 2: observatorio_exports
+2/2 Test #2: observatorio_exports .............   Passed    1.66 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   5.02 sec

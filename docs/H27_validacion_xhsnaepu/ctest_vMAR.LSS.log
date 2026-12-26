@@ -1,0 +1,15 @@
+ctest --test-dir <VALIDACION>/reg_vMAR.LSS --output-on-failure --no-tests=error
+Internal ctest changing into directory: <VALIDACION>/reg_vMAR.LSS
+Test project <VALIDACION>/reg_vMAR.LSS
+    Start 1: contracts
+1/4 Test #1: contracts ........................   Passed    0.76 sec
+    Start 2: infrastructure
+2/4 Test #2: infrastructure ...................   Passed    0.34 sec
+    Start 3: json_exchange
+3/4 Test #3: json_exchange ....................   Passed    0.40 sec
+    Start 4: context_contracts
+4/4 Test #4: context_contracts ................   Passed    0.32 sec
+
+100% tests passed, 0 tests failed out of 4
+
+Total Test time (real) =   1.83 sec

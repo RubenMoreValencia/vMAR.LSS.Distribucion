@@ -1,0 +1,11 @@
+caso	documento	sujeto	relacion	objeto	polaridad	modalidad
+afirmacion_es	es_ev	evidence	validation	improvement	positive	asserted
+negacion_es	es_neg	evidence	validation	improvement	negative	asserted
+modalidad_es	es_may	strategy	reduction	risk	positive	possible
+contradiccion_es	es_con	strategy	reduction	risk	positive	asserted
+contradiccion_es	es_no	strategy	reduction	risk	negative	asserted
+afirmacion_en	en_ev	evidence	validation	improvement	positive	asserted
+negacion_en	en_neg	evidence	validation	improvement	negative	asserted
+modalidad_en	en_may	strategy	reduction	risk	positive	possible
+contradiccion_en	en_con	strategy	reduction	risk	positive	asserted
+contradiccion_en	en_no	strategy	reduction	risk	negative	asserted
